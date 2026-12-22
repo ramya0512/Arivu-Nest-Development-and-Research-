@@ -283,8 +283,11 @@ By completing this internship, I successfully:
 - 🎥 Project Demonstrations
 Project| Demo Admin Module| "Watch Demo" (https://drive.google.com/file/d/16fXrTFVqAoyghbj-i74OM3Bgm8OiHZVJ/view?usp=sharing) Official Website Features| "Watch Demo" (https://drive.google.com/file/d/141wT4ngCOt_4nKU3tSemqJy_2FykNyhy/view?usp=drive_link) All Demo Videos| "Google Drive Folder" (https://drive.google.com/drive/folders/1zVF1dD94biT3l-ycEh64w8-ILkbn-M3n?usp=sharing)
 
-🙌 Acknowledgement
-I sincerely thank Dr. S. Sabitha Shunmugapriya, Ph.D., Founder & Executive Director of Arivu Nest Research and Development Center, Kovilpatti, and Nandhakumar Murugan, Technical Lead & Mentor, for their valuable guidance and support. I also thank the entire Arivu Nest R&D team for providing me with this valuable internship opportunity, continuous guidance, and practical learning experiences.
+🙌Head Acknowledgement
+I sincerely thank Dr. S. Sabitha Shunmugapriya, Ph.D., Founder & Executive Director of Arivu Nest Research and Development Center, Kovilpatti.
+ Mentor Acknowledgement:
+I would also like to express my sincere gratitude to Nandhakumar Murugan (Technical Lead & Mentor) for his valuable guidance, mentorship, technical discussions, and support throughout the internship.
+I also thank the entire Arivu Nest R&D team for providing me with this valuable internship opportunity, continuous guidance, and practical learning experiences.
 I am grateful for the opportunity to work on the LMS prototype, contribute to the official Arivu Nest website using its original source code, participate in technical and research review meetings, and explore Artificial Intelligence and Machine Learning.
 
 This 15-day journey helped me improve my technical knowledge, problem-solving abilities, development skills, research understanding, and confidence in working with real-world projects.
